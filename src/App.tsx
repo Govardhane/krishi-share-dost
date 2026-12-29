@@ -11,6 +11,7 @@ import ListEquipment from "./pages/ListEquipment";
 import Auth from "./pages/Auth";
 import Profile from "./pages/Profile";
 import NotFound from "./pages/NotFound";
+import KisanAI from "./pages/KisanAI";
 
 const queryClient = new QueryClient();
 
@@ -28,6 +29,7 @@ const App = () => (
             <Route path="/list-equipment" element={<ListEquipment />} />
             <Route path="/auth" element={<Auth />} />
             <Route path="/profile" element={<Profile />} />
+            <Route path="/kisan-ai" element={<KisanAI />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </AuthProvider>

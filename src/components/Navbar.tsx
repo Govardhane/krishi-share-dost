@@ -12,10 +12,11 @@ const Navbar = () => {
   const navigate = useNavigate();
   const [mobileOpen, setMobileOpen] = useState(false);
   const { user, signOut } = useAuth();
-  const { t } = useLang();
+  const { t, lang } = useLang();
 
   const links = [
     { to: "/", label: t("nav.home") },
+    { to: "/kisan-ai", label: lang === "mr" ? "किसान एआय" : "Kisan AI" },
     { to: "/browse", label: t("nav.browse") },
     { to: "/list-equipment", label: t("nav.list") },
   ];

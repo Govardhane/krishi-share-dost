@@ -5,9 +5,11 @@ import aiImg from "@/assets/AI.webp.asset.json";
 import weatherImg from "@/assets/wether.webp.asset.json";
 import livestockImg from "@/assets/live_stack.webp.asset.json";
 import newsImg from "@/assets/farmer_news_update.jpg.asset.json";
+import { Link } from "react-router-dom";
+import { Button } from "@/components/ui/button";
 
 const features = [
-  { icon: Sparkles, key: "f1", live: false, img: aiImg.url },
+  { icon: Sparkles, key: "f1", live: true, img: aiImg.url },
   { icon: CloudSun, key: "f2", live: false, img: weatherImg.url },
   { icon: Tractor, key: "f3", live: true, img: equipmentImg.url },
   { icon: PawPrint, key: "f4", live: false, img: livestockImg.url },
@@ -67,6 +69,7 @@ const PlatformFeatures = () => {
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                   {t(`plat.${feature.key}.d`)}
                 </p>
+                {feature.key === "f1" && <Button asChild className="mt-4"><Link to="/kisan-ai">{t("hero.explore")}</Link></Button>}
               </div>
             </div>
           ))}
